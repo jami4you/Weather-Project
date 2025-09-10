@@ -1,0 +1,144 @@
+.weather {
+    place-self: center;
+    padding: 40px;
+    border-radius: 10px;
+    background-image: linear-gradient(45deg, #192552, #191b31);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.search-bar{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.search-bar input {
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    padding-left: 25px;
+    color: #626262;
+    background: #ebfffc;
+    font-size: 18px;
+}
+.search-bar img {
+    width: 50px;
+    padding: 15px;
+    border-radius: 50%;
+    background: #ebfffc;
+    cursor: pointer ;
+}
+.weather-icon {
+    width: 100px;
+    margin: 30px 0;
+}
+.weatherParts {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+justify-items: center;
+    color: #fff;
+    gap: 5px;
+    
+}
+.weatherParts div {
+    justify-items: center;
+    padding-top: 60px;
+}
+.temperature {
+    color: #fff;
+    font-size: 25px;
+    line-height: 1;
+}
+.description {
+    color: #fff;
+}
+.location {
+    color: #d4c32c;
+    font-size: 40px;
+    margin-top: 20px;
+}
+.weather-data{
+    width: 100%;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+.weather-data .col {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 18px;
+}
+.weather-data .col span {
+    display: block;
+    font-size: 16px;
+}
+.weather-data .col img {
+    margin-top: 0;
+    width: 35px;
+}
+.forecast {
+    margin-top: 20px;
+    background-color:rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    width: 100%;
+    border-radius: 10px;
+}
+.forecast-details {
+    color: #fff;
+    font-size: 16px;;
+}
+
+.forecast li {
+    list-style-type: none;
+    display: flex;
+    justify-content:space-between;
+    align-items: flex-start;
+}
+.eqColumn {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    gap: 16px; /* space between rows/columns */
+  }
+.weekday {
+    color: yellow;
+    font-weight: bold;
+
+}
+.wHigh {
+    color: pink;
+  
+   
+    
+}
+.wLow {
+    color:rgb(152, 152, 234);
+}
+
+.error {
+    color: #fff;
+    margin-top: 20px;
+}
+.btn {
+    padding: 12px 24px;
+    background-color: transparent; /* green */
+    color: white;
+    border: none;
+   
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+   
+    transition: transform 0.2s ease, background-color 0.3s ease;
+  }
+  
+  .btn:hover {
+    color: rgb(232, 226, 194);
+  }
+  
+  .btn:active {
+    transform: scale(0.95); /* slight press effect */
+  }
+  
